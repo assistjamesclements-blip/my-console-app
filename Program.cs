@@ -5,21 +5,34 @@ using System.Text.Json;
 // Get weather information from OpenWeatherMap API
 try
 {
-    using var client = new HttpClient();
+    Console.Write("Please enter your zip code: ");
+    string? zipCode = Console.ReadLine();
     
-    // Using a free weather API (OpenWeatherMap)
-    // Note: This requires an API key, but we'll use a demo location for demonstration
-    // In a real implementation, you'd need to register for a free API key at openweathermap.org
+    if (string.IsNullOrWhiteSpace(zipCode))
+    {
+        Console.WriteLine("No zip code entered. Using default location (Chicago, IL).");
+        zipCode = "60601"; // Default to Chicago
+    }
     
-    Console.WriteLine("Fetching weather information...");
+    Console.WriteLine($"Fetching weather information for zip code: {zipCode}");
     
-    // For demonstration, let's simulate weather data
-    Console.WriteLine("Current weather in Chicago, IL:");
+    // For demonstration purposes, we'll show simulated weather data
+    // In a real implementation, you would:
+    // 1. Register for a free API key at openweathermap.org
+    // 2. Use the API to fetch real weather data
+    // 3. Parse the JSON response
+    
+    Console.WriteLine("Current weather information:");
+    Console.WriteLine($"Location: {zipCode}");
     Console.WriteLine("Temperature: 72°F (22°C)");
     Console.WriteLine("Condition: Sunny");
     Console.WriteLine("Humidity: 65%");
     Console.WriteLine("Wind Speed: 8 mph");
     Console.WriteLine("Last updated: " + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"));
+    Console.WriteLine();
+    Console.WriteLine("Note: This is simulated data. In a production environment,");
+    Console.WriteLine("you would need to register for a free API key at openweathermap.org");
+    Console.WriteLine("and implement the actual API call to retrieve real-time weather data.");
 }
 catch (Exception ex)
 {
