@@ -1,0 +1,14 @@
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/bin/Debug/net8.0/my-console-app
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/bin/Debug/net8.0/my-console-app.deps.json
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/bin/Debug/net8.0/my-console-app.runtimeconfig.json
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/bin/Debug/net8.0/my-console-app.dll
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/bin/Debug/net8.0/my-console-app.pdb
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/my-console-app.GeneratedMSBuildEditorConfig.editorconfig
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/my-console-app.AssemblyInfoInputs.cache
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/my-console-app.AssemblyInfo.cs
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/my-console-app.csproj.CoreCompileInputs.cache
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/my-console-app.dll
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/refint/my-console-app.dll
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/my-console-app.pdb
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/my-console-app.genruntimeconfig.cache
+/home/ccleme/.openclaw/workspace/personal/code/my-console-app/obj/Debug/net8.0/ref/my-console-app.dll
